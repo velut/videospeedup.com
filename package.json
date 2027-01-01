@@ -44,7 +44,7 @@
 		"svelte-check": "^4.7.8",
 		"tailwindcss": "^4.3.5",
 		"typescript": "^6.0.3",
-		"unplugin-icons": "^24.0.0",
+		"unplugin-icons": "^24.0.1",
 		"vite": "^8.4.6"
 	},
 	"imports": {
